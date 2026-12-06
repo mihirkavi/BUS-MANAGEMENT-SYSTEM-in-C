@@ -27,7 +27,7 @@ g++ membership.cpp -o membership.exe
 
 Run `membership.exe` from the same folder, because member data files are created in the working directory.
 
-The repository also contains a prebuilt `membership.exe` and precompiled header files (`*.gch`). I did not verify the prebuilt binary. Building from source is the safer route.
+No prebuilt binary is included: build from source as above.
 
 ## Project structure
 
@@ -36,11 +36,13 @@ The repository also contains a prebuilt `membership.exe` and precompiled header 
 | `membership.cpp` | Main menu, registration, login, admin menu |
 | `account.h` | Balance, recharge, booking and booking history |
 | `DSA_project.h` | Bus schedules and catalog |
-| `admin.txt` | Admin account data read at login |
+| `admin.txt` | Placeholder admin account file (username, password, registration number), one value per line |
 
 ## Status and known limits
 
-- The admin credentials are stored in plain text in `admin.txt`, and passwords are stored unencrypted. This is a classroom demo and not suitable for real use.
+- Account files, including `admin.txt`, store passwords in plain text. The tracked `admin.txt` holds placeholder values only.
+- Signing in with the username `admin` opens the admin menu without checking the password.
+- This is a classroom demo from undergraduate study and is not suitable for real use.
 - Letting an administrator re-enter bus details and schedules was planned but is not finished.
 
 ## License

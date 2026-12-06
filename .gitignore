@@ -1,0 +1,6 @@
+# Build output
+*.exe
+*.gch
+# Member data files created at runtime (admin.txt is the tracked placeholder)
+*.txt
+!admin.txt
